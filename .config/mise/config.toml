@@ -18,7 +18,7 @@ ripgrep = "15.2.0"
 fzf = "0.74.4"
 starship = "1.26.0"
 neovim = "stable"
-github-cli = "2.102.0"
+github-cli = "latest"
 terraform = "1.16.4"
 # aws-cli は GitHub Releases を作らずタグだけを打つので、mise が公開日時を取れず
 # minimum_release_age が効かない。bump したら公開から 7 日経っているかタグの日時で確かめる
